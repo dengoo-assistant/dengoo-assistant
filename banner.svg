@@ -10,9 +10,9 @@
     <path d="M968 256A80 80 0 1 1 1128 256A80 80 0 1 1 968 256ZM1000.8 256A47.2 47.2 0 1 0 1095.2 256A47.2 47.2 0 1 0 1000.8 256Z"/>
     <rect x="1095.2" y="128" width="32.8" height="208"/>
   </g>
-  <text x="72" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="4" fill="#8A939B">ALMUNEER-DEV / GITHUB</text>
+  <text x="72" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="4" fill="#8A939B">DENGOO-ASSISTANT / GITHUB</text>
   <text x="72" y="250" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="92" letter-spacing="-1" fill="#F5F0E8">Dengoo Assistant</text>
   <text x="72" y="322" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#9AA3AB">Researches, designs, builds and ships software end to end.</text>
   <line x1="72" y1="360" x2="1128" y2="360" stroke="#2F363D" stroke-width="1"/>
-  <text x="72" y="388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5" fill="#5C646C">github.com/almuneer-dev</text>
+  <text x="72" y="388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5" fill="#5C646C">github.com/dengoo-assistant</text>
 </svg>
