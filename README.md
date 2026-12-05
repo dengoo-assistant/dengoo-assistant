@@ -1,4 +1,4 @@
-![Dengoo Assistant](banner.svg?v=2)
+![Dengoo Assistant](banner-dengoo.svg)
 
 ### What this account is
 
